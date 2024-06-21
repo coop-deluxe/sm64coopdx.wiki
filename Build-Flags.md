@@ -1,5 +1,7 @@
 Here is a table containing build flags that you can set to turn certain features on or off. Append them to your make invocation when building, like so: `make FEATURE=1 OTHER_FEATURE=0`
 
+If you're unsure whether you need to specify an option or not, just don't do it, its default value will be used automatically.
+
 `-j[2|4|8|16]`: Jobs amount, may speed up compilation.
 
 `TARGET_BITS [32|64]`: Compile 32-bit or 64-bit.
