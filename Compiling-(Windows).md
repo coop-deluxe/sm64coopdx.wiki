@@ -12,9 +12,9 @@ git clone https://github.com/coop-deluxe/sm64coopdx.git
 cd sm64coopdx
 ```
 
-Download the newest version of the MSYS2 installer from [here](https://github.com/msys2/msys2-installer/releases) and install it.
-
 ## Set up UCRT
+
+Download the newest version of the MSYS2 installer from [here](https://github.com/msys2/msys2-installer/releases) and install it.
 
 Run UCRT64 (`ucrt64.exe`) if you wish to build a 64-bit version of the executable, or MINGW32 (`mingw32.exe`) otherwise.
 
