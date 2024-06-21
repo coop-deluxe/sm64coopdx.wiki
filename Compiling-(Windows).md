@@ -4,6 +4,14 @@
 
 ⚠️ **You no longer need to compile the game just to play! With sm64coopdx v1.0, you are now able to download the game [here](https://github.com/coop-deluxe/sm64coopdx/releases/latest).** ⚠️
 
+## Download the source code
+
+You can either download the source code for this project as a ZIP, or obtain it using `git clone`:
+```sh
+git clone https://github.com/coop-deluxe/sm64coopdx.git
+cd sm64coopdx
+```
+
 Download the newest version of the MSYS2 installer from [here](https://github.com/msys2/msys2-installer/releases) and install it.
 
 ## Set up UCRT
