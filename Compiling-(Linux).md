@@ -50,6 +50,8 @@ While the ROM is no longer needed for extracting any copyrighted assets, it is s
 
 Get your vanilla US Super Mario 64 8 MB Z64 format ROM file and rename it to `baserom.us.z64` before putting it in the root of the project (the same folder as the Makefile.)
 
+If you have a ROM that matches the criteria above minus the file extension (if it's `.v64` or `.n64`) then you can use this [online ROM byteswapper](https://hack64.net/tools/swapper.php) to convert it into the `.z64` file format.
+
 ## Compilation
 
 Finally, it's time to compile. in the terminal, navigate to the folder in which you cloned or downloaded sm64coopdx if you haven't already. Once you're there, run the following command:
