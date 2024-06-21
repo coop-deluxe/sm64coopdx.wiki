@@ -60,7 +60,7 @@ Get your vanilla US Super Mario 64 8 MB Z64 format ROM file and rename it to `ba
 
 ## Compilation
 
-Finally, it's time to compile. in UCRT64, navigate to the folder in which you cloned or downloaded sm64coopdx. Once you're there, run the following command:
+Finally, it's time to compile. in UCRT64, navigate to the folder in which you cloned or downloaded sm64coopdx if you haven't already. Once you're there, run the following command:
 ```sh
 make -j
 ```
