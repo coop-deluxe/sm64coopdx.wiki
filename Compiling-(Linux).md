@@ -12,7 +12,7 @@ git clone https://github.com/coop-deluxe/sm64coopdx.git
 cd sm64coopdx
 ```
 
-## Install Dependencies
+## Install dependencies
 
 The build system has the following package requirements:
 
