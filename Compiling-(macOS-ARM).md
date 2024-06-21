@@ -50,4 +50,8 @@ Finally, it's time to compile. in the terminal, navigate to the folder in which 
 ```sh
 gmake OSX_BUILD=1 TARGET_ARCH=x86_64-apple-darwin TARGET_BITS=64
 ```
+OSX_BUILD must be specified to be 1, TARGET_ARCH must be x86_64-apple-darwin, and TARGET_BITS must be 64.
+
+**NOTE:** You will be unable to build a native M1 build until this project is moved off of GCC 9. Running through Rosetta will work fine.
+
 You can append [build flags](https://github.com/coop-deluxe/sm64coopdx/wiki/Build-Flags) to your make invocation for any needed changes.
