@@ -64,5 +64,5 @@ Finally, it's time to compile. in UCRT64, navigate to the folder in which you cl
 ```sh
 make -j
 ```
-You can append [build flags](TODO) to your make invocation for any needed changes.
+You can append [build flags](https://github.com/coop-deluxe/sm64coopdx/wiki/Build-Flags) to your make invocation for any needed changes.
 * To access folders on your Windows drive, append any paths with `/c/`
