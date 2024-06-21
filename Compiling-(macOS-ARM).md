@@ -24,7 +24,7 @@ git clone https://github.com/coop-deluxe/sm64coopdx.git
 cd sm64coopdx
 ```
 
-## Install Dependencies
+## Install dependencies
 
 After installing homebrew, enter this command in the Rosetta terminal to install packages necessary to build sm64coopdx:
 
