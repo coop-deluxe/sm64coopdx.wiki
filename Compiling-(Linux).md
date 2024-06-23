@@ -1,8 +1,6 @@
 # Linux:
 
-⚠️ **This guide is not valid yet as sm64coopdx v1.0 has not dropped. We are just setting up the wiki pages.** ⚠️
-
-⚠️ **You no longer need to compile the game just to play! With sm64coopdx v1.0, you are now able to download the game [here](https://github.com/coop-deluxe/sm64coopdx/releases/latest).** ⚠️
+⚠️ **This guide is partially invalid as sm64coopdx v1.0 has not dropped. We are just setting up the wiki pages.** ⚠️
 
 ## Download the source code
 
