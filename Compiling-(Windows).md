@@ -1,9 +1,5 @@
 # Windows:
 
-⚠️ **This guide is not valid yet as sm64coopdx v1.0 has not dropped. We are just setting up the wiki pages.** ⚠️
-
-⚠️ **You no longer need to compile the game just to play! With sm64coopdx v1.0, you are now able to download the game [here](https://github.com/coop-deluxe/sm64coopdx/releases/latest).** ⚠️
-
 ## Download the source code
 
 You can either download the source code for this project as a ZIP, or obtain it using `git clone`:
@@ -12,11 +8,11 @@ git clone https://github.com/coop-deluxe/sm64coopdx.git
 cd sm64coopdx
 ```
 
-## Set up UCRT
+## Set up MINGW64
 
 Download the newest version of the MSYS2 installer from [here](https://github.com/msys2/msys2-installer/releases) and install it.
 
-Run UCRT64 (`ucrt64.exe`) if you wish to build a 64-bit version of the executable, or MINGW32 (`mingw32.exe`) otherwise.
+Run MINGW64 (`mingw64.exe`) if you wish to build a 64-bit version of the executable, or MINGW32 (`mingw32.exe`) otherwise.
 
 Enter `pacman -Syuu` in the prompt and hit Enter. Press `Y` when it asks if you want to update packages. If it asks you to close the prompt, do so, then restart it and run the same command again. This updates the packages to their latest versions.
 
@@ -34,7 +30,6 @@ mingw-w64-ucrt-x86_64-gcc \
 mingw-w64-ucrt-x86_64-glew \
 mingw-w64-ucrt-x86_64-SDL2 \
 mingw-w64-ucrt-x86_64-SDL \
-mingw-w64-ucrt-x86_64-lua53 \
 unzip make git python3
 ```
 
