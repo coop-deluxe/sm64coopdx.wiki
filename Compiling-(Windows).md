@@ -34,7 +34,7 @@ If you have a ROM that matches the criteria above minus the file extension (if i
 
 ## Compilation
 
-Finally, it's time to compile. in UCRT64, navigate to the folder in which you cloned or downloaded sm64coopdx if you haven't already. Once you're there, run the following command:
+Finally, it's time to compile. in MINGW, navigate to the folder in which you cloned or downloaded sm64coopdx if you haven't already. Once you're there, run the following command:
 ```sh
 make -j
 ```
