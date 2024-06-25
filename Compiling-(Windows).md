@@ -20,34 +20,9 @@ Enter `pacman -Syuu` in the prompt and hit Enter. Press `Y` when it asks if you 
 
 ## Install dependencies
 
-<table><tr>
-  <th>64-bit version</th>
-  <th>32-bit version</th>
-</tr><tr>
-  <td>
-
+```sh
+pacman -S unzip make git mingw-w64-i686-gcc mingw-w64-x86_64-gcc mingw-w64-i686-glew mingw-w64-x86_64-glew mingw-w64-i686-SDL2 mingw-w64-i686-SDL mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL python3
 ```
-pacman -S \
-mingw-w64-ucrt-x86_64-gcc \
-mingw-w64-ucrt-x86_64-glew \
-mingw-w64-ucrt-x86_64-SDL2 \
-mingw-w64-ucrt-x86_64-SDL \
-unzip make git python3
-```
-
-  </td><td>
-
-```
-pacman -S \
-mingw-w64-i686-gcc \
-mingw-w64-i686-glew \
-mingw-w64-i686-SDL2 \
-mingw-w64-i686-SDL \
-unzip make git python3
-```
-
-  </td>
-</tr></table>
 
 ## Copy baserom for sound address extraction
 
