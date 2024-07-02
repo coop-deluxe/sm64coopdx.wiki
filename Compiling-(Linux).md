@@ -1,7 +1,5 @@
 # Linux:
 
-⚠️ **This guide is partially invalid as sm64coopdx v1.0 has not dropped. We are just setting up the wiki pages.** ⚠️
-
 ## Download the source code
 
 You can either download the source code for this project as a ZIP, or obtain it using `git clone`:
