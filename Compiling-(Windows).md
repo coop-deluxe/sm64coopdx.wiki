@@ -8,7 +8,7 @@ git clone https://github.com/coop-deluxe/sm64coopdx.git
 cd sm64coopdx
 ```
 
-## Set up MINGW64
+## Set up MINGW64/MINGW32
 
 Download the newest version of the MSYS2 installer from [here](https://github.com/msys2/msys2-installer/releases) and install it.
 
