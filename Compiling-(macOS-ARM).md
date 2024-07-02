@@ -1,7 +1,5 @@
 # macOS ARM:
 
-⚠️ **This guide is partially invalid as sm64coopdx v1.0 has not dropped. We are just setting up the wiki pages.** ⚠️
-
 ## Setup the environment
 
 Follow the Homebrew installation instructions [here](https://brew.sh/), pasting the given line in Rosetta Terminal.
