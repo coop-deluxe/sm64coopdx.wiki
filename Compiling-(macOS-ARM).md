@@ -2,15 +2,7 @@
 
 ## Setup the environment
 
-Follow the Homebrew installation instructions [here](https://brew.sh/), pasting the given line in Rosetta Terminal.
-
-**TIP:** To make your life easier, add the following aliases to your .zshrc
-```sh
-alias ibrew="arch -x86_64 /usr/local/bin/brew"
-alias iarch="arch -x86_64"
-```
-
-Start a terminal through Rosetta by running `arch -x86_64 zsh`. All commands in this tutorial must be run within this terminal.
+Firstly, install [Homebrew](https://brew.sh/), this will be used to download the dependencies.
 
 ## Download the source code
 
@@ -22,15 +14,11 @@ cd sm64coopdx
 
 ## Install dependencies
 
-After installing homebrew, enter this command in the Rosetta terminal to install packages necessary to build sm64coopdx:
+After installing homebrew, open up the Terminal application, and run this command:
 
 ```sh
-/usr/local/bin/brew install make mingw-w64 gcc gcc@9 sdl2 pkg-config glew glfw3 libusb audiofile coreutils
+brew install make mingw-w64 gcc sdl2 pkg-config glew glfw3 libusb audiofile coreutils
 ```
-
-### Disable ARM dependencies
-
-You will need to disable glew and SDL2 if you have installed them using native brew. You can do this either by uninstalling them through native brew, or by temporarily renaming the symlinks in `/opt/homebrew/Cellar/[dependency]`. The build system will choke on ARM dependenices without even looking for compatible x86_64 dependencies.
 
 ## Copy baserom for sound address extraction
 
@@ -44,10 +32,24 @@ If you have a ROM that matches the criteria above minus the file extension (if i
 
 Finally, it's time to compile. in the terminal, navigate to the folder in which you cloned or downloaded sm64coopdx if you haven't already. Once you're there, run the following command:
 ```sh
-gmake OSX_BUILD=1 TARGET_ARCH=x86_64-apple-darwin TARGET_BITS=64
+gmake OSX_BUILD=1
 ```
-OSX_BUILD must be specified to be 1, TARGET_ARCH must be x86_64-apple-darwin, and TARGET_BITS must be 64.
-
-**NOTE:** You will be unable to build a native M1 build until this project is moved off of GCC 9. Running through Rosetta will work fine.
+OSX_BUILD must be specified to be 1.
 
 You can append [build flags](https://github.com/coop-deluxe/sm64coopdx/wiki/Build-Flags) to your make invocation for any needed changes.
+
+## Finding and moving `sm64coopdx.app`
+
+Once it's done compiling, you will now have a .app file. If you would like to move it to the applications folder, you can run this terminal command:
+
+```sh
+cp build/us_pc/sm64coopdx.app /Applications/
+```
+
+If you want to move it elsewhere, I would recommend running:
+
+```sh
+cp build/us_pc/sm64coopdx.app ~/Downloads/
+```
+
+Then navigate to the `Downloads` folder, and move sm64ex-coop.app to where you want it to be.
