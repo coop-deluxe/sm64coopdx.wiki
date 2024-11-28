@@ -37,7 +37,7 @@ sudo dnf install python3.i686 glew-devel.i686 SDL2-devel.i686 zlib-devel.i686 li
 ```
 ### Arch Linux / SteamOS
 ```sh
-sudo pacman -S base-devel python sdl2 glew zlib-devel libcurl-devel
+sudo pacman -S base-devel glibc linux-api-headers python sdl2 glew zlib libglvnd libcurl-compat
 ```
 
 ## Copy baserom for sound address extraction
