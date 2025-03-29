@@ -23,17 +23,9 @@ The build system has the following package requirements:
 ```sh
 sudo apt install build-essential git python3 libglew-dev libsdl2-dev libz-dev libcurl4-openssl-dev
 ```
-### Debian / Ubuntu - targeting 32 bits
-```sh
-sudo apt install build-essential git python3 libglew-dev:i386 libsdl2-dev:i386 libz-dev:i386 libcurl4-openssl-dev:i386
-```
 ### Fedora - targeting 64 bits
 ```sh
 sudo dnf install make gcc python3 glew-devel SDL2-devel zlib-devel libcurl-devel
-```
-### Fedora - targeting 32 bits
-```sh
-sudo dnf install python3.i686 glew-devel.i686 SDL2-devel.i686 zlib-devel.i686 libcurl-devel.i686
 ```
 ### Arch Linux / SteamOS
 ```sh
