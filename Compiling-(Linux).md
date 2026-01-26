@@ -29,7 +29,7 @@ sudo dnf install make gcc python3 glew-devel SDL2-devel zlib-devel libcurl-devel
 ```
 ### Arch Linux / SteamOS
 ```sh
-sudo pacman -S base-devel glibc linux-api-headers python sdl2 glew zlib libglvnd libcurl-compat
+sudo pacman -S base-devel glibc linux-api-headers python sdl2 glew zlib libglvnd curl libcurl-compat
 ```
 
 ## Compilation
