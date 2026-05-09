@@ -25,7 +25,7 @@ sudo apt install build-essential git python3 libglew-dev libsdl2-dev libz-dev li
 ```
 ### Fedora - targeting 64 bits
 ```sh
-sudo dnf install make gcc python3 glew-devel SDL2-devel zlib-devel libcurl-devel
+sudo dnf install make gcc gcc-c++ python3 glew-devel SDL2-devel zlib-devel libcurl-devel
 ```
 ### Arch Linux / SteamOS
 ```sh
