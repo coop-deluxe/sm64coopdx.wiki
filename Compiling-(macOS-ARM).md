@@ -17,7 +17,7 @@ cd sm64coopdx
 After installing homebrew, open up the Terminal application, and run this command:
 
 ```sh
-brew install make mingw-w64 gcc sdl2 pkg-config glew glfw3 libusb audiofile coreutils
+brew install make mingw-w64 gcc sdl2 pkg-config glew glfw3 libusb coreutils
 ```
 
 ## Compilation
